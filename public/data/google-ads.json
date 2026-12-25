@@ -1,27 +1,20 @@
 {
   "platform": "google_ads",
   "platform_name": "Google Ads",
-  "last_updated": "2026-12-24T06:15:40.408918Z",
+  "last_updated": "2026-12-25T06:16:23.759370Z",
   "date_range": {
-    "start": "2025-12-24",
-    "end": "2026-12-24"
+    "start": "2025-12-25",
+    "end": "2026-12-25"
   },
   "summary": {
-    "total_spend": 72865.06,
-    "total_impressions": 181238,
-    "total_clicks": 12100,
-    "ctr": 0.0668,
+    "total_spend": 72940.39,
+    "total_impressions": 181691,
+    "total_clicks": 12110,
+    "ctr": 0.0667,
     "conversions": 6431,
     "avg_cpc": 6.02
   },
   "daily": [
-    {
-      "date": "2025-12-24",
-      "spend": 21.46,
-      "impressions": 63,
-      "clicks": 7,
-      "conversions": 0.0
-    },
     {
       "date": "2025-12-25",
       "spend": 28.4,
@@ -2572,9 +2565,16 @@
     },
     {
       "date": "2026-12-24",
-      "spend": 0.0,
-      "impressions": 10,
-      "clicks": 0,
+      "spend": 95.360621,
+      "impressions": 506,
+      "clicks": 16,
+      "conversions": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "spend": 1.43,
+      "impressions": 20,
+      "clicks": 1,
       "conversions": 0.0
     }
   ],
@@ -2583,21 +2583,21 @@
       "id": "19638300165",
       "name": "PolicyEngine: US",
       "status": "ENABLED",
-      "spend": 64535.019747,
-      "impressions": 155548,
-      "clicks": 10181,
+      "spend": 64623.130368,
+      "impressions": 156009,
+      "clicks": 10194,
       "conversions": 6340.33333,
-      "ctr": 0.06545246483400623
+      "ctr": 0.06534238409322539
     },
     {
       "id": "19645727936",
       "name": "PolicyEngine: UK and rest of world",
       "status": "ENABLED",
-      "spend": 8330.039921,
-      "impressions": 25690,
-      "clicks": 1919,
+      "spend": 8317.259921,
+      "impressions": 25682,
+      "clicks": 1916,
       "conversions": 90.66667,
-      "ctr": 0.0746983261969638
+      "ctr": 0.0746047815590686
     }
   ],
   "ad_groups": [
@@ -2606,9 +2606,9 @@
       "name": "Child Tax Credit",
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
-      "spend": 1073.641465,
-      "impressions": 1627,
-      "clicks": 84,
+      "spend": 1067.871465,
+      "impressions": 1607,
+      "clicks": 83,
       "conversions": 0.0
     },
     {
@@ -2627,7 +2627,7 @@
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
       "spend": 2428.08989,
-      "impressions": 5328,
+      "impressions": 5298,
       "clicks": 210,
       "conversions": 0.0
     },
@@ -2646,9 +2646,9 @@
       "name": "Benefit cliffs (US)",
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
-      "spend": 79.17593,
-      "impressions": 132,
-      "clicks": 38,
+      "spend": 78.43593,
+      "impressions": 131,
+      "clicks": 37,
       "conversions": 1.653558
     },
     {
@@ -2656,9 +2656,9 @@
       "name": "US basic income",
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
-      "spend": 65.063749,
-      "impressions": 132,
-      "clicks": 31,
+      "spend": 63.213749,
+      "impressions": 130,
+      "clicks": 30,
       "conversions": 3.0
     },
     {
@@ -2736,9 +2736,9 @@
       "name": "Marriage Calculator",
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
-      "spend": 47414.836017,
-      "impressions": 121476,
-      "clicks": 7502,
+      "spend": 47509.826638,
+      "impressions": 121944,
+      "clicks": 7516,
       "conversions": 5732.666666
     },
     {
@@ -2787,7 +2787,7 @@
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
       "spend": 2520.689027,
-      "impressions": 3558,
+      "impressions": 3560,
       "clicks": 404,
       "conversions": 167.0
     },
@@ -2816,9 +2816,9 @@
       "name": "Brand",
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
-      "spend": 697.011262,
-      "impressions": 2413,
-      "clicks": 598,
+      "spend": 698.491262,
+      "impressions": 2417,
+      "clicks": 600,
       "conversions": 131.679772
     },
     {
@@ -2827,7 +2827,7 @@
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
       "spend": 2929.867262,
-      "impressions": 10847,
+      "impressions": 10887,
       "clicks": 550,
       "conversions": 169.333334
     },
@@ -2856,9 +2856,9 @@
       "name": "Homepage (non-US)",
       "campaign_id": "19645727936",
       "campaign_name": "PolicyEngine: UK and rest of world",
-      "spend": 1723.118931,
-      "impressions": 2257,
-      "clicks": 350,
+      "spend": 1710.338931,
+      "impressions": 2250,
+      "clicks": 347,
       "conversions": 46.66667
     },
     {
@@ -2867,7 +2867,7 @@
       "campaign_id": "19645727936",
       "campaign_name": "PolicyEngine: UK and rest of world",
       "spend": 7.07,
-      "impressions": 23,
+      "impressions": 22,
       "clicks": 3,
       "conversions": 1.0
     },
@@ -2982,9 +2982,9 @@
         "Calculate The Impact That Child Tax Credit Would Have On Your Household Income",
         "What Is Child Tax Credit And How Much Is It Worth? Find Out Now"
       ],
-      "spend": 1073.641465,
-      "impressions": 1627,
-      "clicks": 84,
+      "spend": 1067.871465,
+      "impressions": 1607,
+      "clicks": 83,
       "conversions": 0.0
     },
     {
@@ -3058,7 +3058,7 @@
         "The Federal Earned Income Tax Credit Is Accrued By Working And It Lowers Tax Liability"
       ],
       "spend": 2428.08989,
-      "impressions": 5328,
+      "impressions": 5298,
       "clicks": 210,
       "conversions": 0.0
     },
@@ -3129,9 +3129,9 @@
         "Use Our Policy Calculator To Avoid The Benefits Cliff With Your Reforms",
         "Find Out What Welfare Cliffs Are And How You Can Avoid Them In Your Policy Reforms"
       ],
-      "spend": 79.17593,
-      "impressions": 132,
-      "clicks": 38,
+      "spend": 78.43593,
+      "impressions": 131,
+      "clicks": 37,
       "conversions": 1.653558
     },
     {
@@ -3166,9 +3166,9 @@
         "Calculate The Impact That Universal Basic Income Would Have On You And The Country",
         "Calculate Impact Of Different Forms Of Basic Income, From UBI To Means-Dependent Payments"
       ],
-      "spend": 65.063749,
-      "impressions": 132,
-      "clicks": 31,
+      "spend": 63.213749,
+      "impressions": 130,
+      "clicks": 30,
       "conversions": 3.0
     },
     {
@@ -3553,9 +3553,9 @@
         "Should you file jointly or separately? See the full impact on taxes and benefits.",
         "Calculate your marriage penalty or bonus across taxes and benefits. Free on PolicyEngine."
       ],
-      "spend": 47414.836017,
-      "impressions": 121476,
-      "clicks": 7502,
+      "spend": 47509.826638,
+      "impressions": 121944,
+      "clicks": 7516,
       "conversions": 5732.666666
     },
     {
@@ -3730,7 +3730,7 @@
         "Model enhanced premium tax credits, subsidy cliffs, and ACA reforms. Free and open source."
       ],
       "spend": 2520.689027,
-      "impressions": 3558,
+      "impressions": 3560,
       "clicks": 404,
       "conversions": 167.0
     },
@@ -3872,9 +3872,9 @@
         "The only open-source microsimulation covering taxes and benefits across all 50 states.",
         "Calculate taxes and benefits under current law, and any policy reform."
       ],
-      "spend": 697.011262,
-      "impressions": 2413,
-      "clicks": 598,
+      "spend": 698.491262,
+      "impressions": 2417,
+      "clicks": 600,
       "conversions": 131.679772
     },
     {
@@ -3888,7 +3888,7 @@
       "headlines": [],
       "descriptions": [],
       "spend": 2929.867262,
-      "impressions": 10847,
+      "impressions": 10887,
       "clicks": 550,
       "conversions": 169.333334
     },
@@ -3958,9 +3958,9 @@
         "Compute The Impact Of Policy Reforms. A Tool To Assist With Policy And Economic Research",
         "From Idea To Impact: Score Your Policy Reform On PolicyEngine's Policy Calculator"
       ],
-      "spend": 1723.118931,
-      "impressions": 2257,
-      "clicks": 350,
+      "spend": 1710.338931,
+      "impressions": 2250,
+      "clicks": 347,
       "conversions": 46.66667
     },
     {
@@ -3995,7 +3995,7 @@
         "Find Out What Welfare Cliffs Are And How You Can Avoid Them In Your Policy Reforms"
       ],
       "spend": 7.07,
-      "impressions": 23,
+      "impressions": 22,
       "clicks": 3,
       "conversions": 1.0
     },
@@ -4267,46 +4267,46 @@
       "text": "marriage tax calculator",
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
-      "spend": 15003.298682,
-      "impressions": 37730,
-      "clicks": 2492,
-      "ctr": 0.06604823747680891
+      "spend": 15044.439303,
+      "impressions": 37830,
+      "clicks": 2499,
+      "ctr": 0.06605868358445678
     },
     {
       "text": "filing jointly vs separately",
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
-      "spend": 13442.761133,
-      "impressions": 33479,
-      "clicks": 2123,
-      "ctr": 0.06341288568953672
+      "spend": 13454.761133,
+      "impressions": 33595,
+      "clicks": 2125,
+      "ctr": 0.06325346033635958
     },
     {
       "text": "how does marriage affect my taxes",
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
-      "spend": 9776.131131,
-      "impressions": 29747,
-      "clicks": 1374,
-      "ctr": 0.04618953171748411
+      "spend": 9817.981131,
+      "impressions": 29936,
+      "clicks": 1379,
+      "ctr": 0.04606493853554249
     },
     {
       "text": "married vs single tax calculator",
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
       "spend": 3945.466576,
-      "impressions": 5125,
+      "impressions": 5138,
       "clicks": 725,
-      "ctr": 0.14146341463414633
+      "ctr": 0.14110548851693266
     },
     {
       "text": "couples tax calculator",
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
       "spend": 3568.93475,
-      "impressions": 11358,
+      "impressions": 11392,
       "clicks": 533,
-      "ctr": 0.046927275928860715
+      "ctr": 0.046787219101123594
     },
     {
       "text": "state tax calculator",
@@ -4322,9 +4322,9 @@
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: US",
       "spend": 2323.04989,
-      "impressions": 5157,
+      "impressions": 5127,
       "clicks": 200,
-      "ctr": 0.03878223773511732
+      "ctr": 0.03900916715428126
     },
     {
       "text": "scottish tax calculator",
@@ -4349,9 +4349,9 @@
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: US",
       "spend": 900.439478,
-      "impressions": 1148,
+      "impressions": 1142,
       "clicks": 70,
-      "ctr": 0.06097560975609756
+      "ctr": 0.06129597197898424
     },
     {
       "text": "scottish income tax rates",
@@ -4439,36 +4439,36 @@
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
       "spend": 560.386821,
-      "impressions": 1345,
+      "impressions": 1352,
       "clicks": 87,
-      "ctr": 0.06468401486988848
+      "ctr": 0.0643491124260355
     },
     {
       "text": "marriage tax impact",
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
       "spend": 551.768068,
-      "impressions": 1429,
+      "impressions": 1432,
       "clicks": 80,
-      "ctr": 0.05598320503848846
+      "ctr": 0.055865921787709494
     },
     {
       "text": "PolicyEngine",
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: UK and rest of world",
-      "spend": 550.713234,
+      "spend": 550.133234,
       "impressions": 1135,
-      "clicks": 245,
-      "ctr": 0.21585903083700442
+      "clicks": 244,
+      "ctr": 0.21497797356828194
     },
     {
       "text": "economic policy",
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: UK and rest of world",
-      "spend": 521.449218,
-      "impressions": 327,
-      "clicks": 34,
-      "ctr": 0.10397553516819572
+      "spend": 513.779218,
+      "impressions": 322,
+      "clicks": 33,
+      "ctr": 0.10248447204968944
     },
     {
       "text": "state tax calculator",
@@ -4501,10 +4501,10 @@
       "text": "public policy analysis",
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: UK and rest of world",
-      "spend": 431.832958,
-      "impressions": 600,
-      "clicks": 48,
-      "ctr": 0.08
+      "spend": 427.302958,
+      "impressions": 598,
+      "clicks": 47,
+      "ctr": 0.07859531772575251
     },
     {
       "text": "health insurance tax credit",
@@ -4555,10 +4555,10 @@
       "text": "policyengine",
       "match_type": "EXACT",
       "campaign_name": "PolicyEngine: US",
-      "spend": 214.593541,
-      "impressions": 768,
-      "clicks": 218,
-      "ctr": 0.2838541666666667
+      "spend": 216.073541,
+      "impressions": 772,
+      "clicks": 220,
+      "ctr": 0.2849740932642487
     },
     {
       "text": "uk tax calculator",
@@ -4600,10 +4600,10 @@
       "text": "tax us",
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: US",
-      "spend": 173.201987,
-      "impressions": 479,
-      "clicks": 14,
-      "ctr": 0.029227557411273485
+      "spend": 167.431987,
+      "impressions": 465,
+      "clicks": 13,
+      "ctr": 0.02795698924731183
     },
     {
       "text": "salary sacrifice pension calculator",
@@ -4646,9 +4646,9 @@
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
       "spend": 135.96,
-      "impressions": 482,
+      "impressions": 484,
       "clicks": 19,
-      "ctr": 0.03941908713692946
+      "ctr": 0.03925619834710744
     },
     {
       "text": "enhanced premium tax credit",
@@ -4699,10 +4699,10 @@
       "text": "policyengine",
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: US",
-      "spend": 79.17593,
-      "impressions": 132,
-      "clicks": 38,
-      "ctr": 0.2878787878787879
+      "spend": 78.43593,
+      "impressions": 131,
+      "clicks": 37,
+      "ctr": 0.2824427480916031
     },
     {
       "text": "salary sacrifice uk",
@@ -4871,7 +4871,7 @@
       "location_name": "China",
       "country_code": "CN",
       "spend": 133.809218,
-      "impressions": 60,
+      "impressions": 59,
       "clicks": 11,
       "conversions": 0.0
     },
@@ -4902,9 +4902,9 @@
     {
       "location_name": "Cyprus",
       "country_code": "CY",
-      "spend": 7.67,
-      "impressions": 3,
-      "clicks": 1,
+      "spend": 0.0,
+      "impressions": 2,
+      "clicks": 0,
       "conversions": 0.0
     },
     {
@@ -5070,9 +5070,9 @@
     {
       "location_name": "Hong Kong",
       "country_code": "HK",
-      "spend": 27.18,
-      "impressions": 50,
-      "clicks": 5,
+      "spend": 26.28,
+      "impressions": 49,
+      "clicks": 3,
       "conversions": 0.0
     },
     {
@@ -5102,9 +5102,9 @@
     {
       "location_name": "Iran",
       "country_code": "IR",
-      "spend": 45.353521,
-      "impressions": 21,
-      "clicks": 7,
+      "spend": 40.823521,
+      "impressions": 20,
+      "clicks": 6,
       "conversions": 0.0
     },
     {
@@ -5151,7 +5151,7 @@
       "location_name": "Japan",
       "country_code": "JP",
       "spend": 25.76,
-      "impressions": 65,
+      "impressions": 64,
       "clicks": 7,
       "conversions": 0.0
     },
@@ -5583,7 +5583,7 @@
       "location_name": "Turkey",
       "country_code": "TR",
       "spend": 323.4,
-      "impressions": 524,
+      "impressions": 520,
       "clicks": 39,
       "conversions": 0.0
     },
@@ -5606,9 +5606,9 @@
     {
       "location_name": "United Kingdom",
       "country_code": "UK",
-      "spend": 6239.449939,
-      "impressions": 21824,
-      "clicks": 1472,
+      "spend": 6239.769939,
+      "impressions": 21826,
+      "clicks": 1473,
       "conversions": 55.5
     },
     {
@@ -5622,9 +5622,9 @@
     {
       "location_name": "United States",
       "country_code": "US",
-      "spend": 64738.27690600001,
-      "impressions": 155847,
-      "clicks": 10255,
+      "spend": 64826.387527,
+      "impressions": 156307,
+      "clicks": 10268,
       "conversions": 6346.5
     },
     {
