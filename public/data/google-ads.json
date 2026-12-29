@@ -1,27 +1,20 @@
 {
   "platform": "google_ads",
   "platform_name": "Google Ads",
-  "last_updated": "2026-12-28T06:22:16.050901Z",
+  "last_updated": "2026-12-29T06:15:47.909262Z",
   "date_range": {
-    "start": "2025-12-28",
-    "end": "2026-12-28"
+    "start": "2025-12-29",
+    "end": "2026-12-29"
   },
   "summary": {
-    "total_spend": 72917.98,
-    "total_impressions": 182190,
-    "total_clicks": 12129,
-    "ctr": 0.0666,
+    "total_spend": 72978.5,
+    "total_impressions": 182702,
+    "total_clicks": 12146,
+    "ctr": 0.0665,
     "conversions": 6431,
     "avg_cpc": 6.01
   },
   "daily": [
-    {
-      "date": "2025-12-28",
-      "spend": 17.94,
-      "impressions": 83,
-      "clicks": 3,
-      "conversions": 0.0
-    },
     {
       "date": "2025-12-29",
       "spend": 68.304421,
@@ -2572,9 +2565,16 @@
     },
     {
       "date": "2026-12-28",
-      "spend": 0.0,
-      "impressions": 3,
-      "clicks": 0,
+      "spend": 73.87,
+      "impressions": 586,
+      "clicks": 19,
+      "conversions": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "spend": 4.59,
+      "impressions": 12,
+      "clicks": 1,
       "conversions": 0.0
     }
   ],
@@ -2583,31 +2583,31 @@
       "id": "19638300165",
       "name": "PolicyEngine: US",
       "status": "ENABLED",
-      "spend": 64626.079361,
-      "impressions": 156528,
-      "clicks": 10215,
+      "spend": 64685.149361,
+      "impressions": 157009,
+      "clicks": 10231,
       "conversions": 6340.33333,
-      "ctr": 0.06525988960441582
+      "ctr": 0.06516186970173685
     },
     {
       "id": "19645727936",
       "name": "PolicyEngine: UK and rest of world",
       "status": "ENABLED",
-      "spend": 8291.899921,
-      "impressions": 25659,
+      "spend": 8287.459921,
+      "impressions": 25643,
       "clicks": 1914,
       "conversions": 90.66667,
-      "ctr": 0.07459370980942359
+      "ctr": 0.07464025270054206
     },
     {
       "id": "24669658725",
       "name": "PolicyEngine: GiveCalc year-end",
       "status": "ENABLED",
-      "spend": 0.0,
-      "impressions": 3,
-      "clicks": 0,
+      "spend": 5.89,
+      "impressions": 50,
+      "clicks": 1,
       "conversions": 0.0,
-      "ctr": 0.0
+      "ctr": 0.02
     }
   ],
   "ad_groups": [
@@ -2617,7 +2617,7 @@
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
       "spend": 1067.871465,
-      "impressions": 1575,
+      "impressions": 1557,
       "clicks": 83,
       "conversions": 0.0
     },
@@ -2636,9 +2636,9 @@
       "name": "Oregon Earned Income Tax Credit",
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
-      "spend": 2339.88989,
-      "impressions": 5193,
-      "clicks": 204,
+      "spend": 2326.40989,
+      "impressions": 5148,
+      "clicks": 202,
       "conversions": 0.0
     },
     {
@@ -2746,9 +2746,9 @@
       "name": "Marriage Calculator",
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
-      "spend": 47606.995631,
-      "impressions": 122584,
-      "clicks": 7542,
+      "spend": 47678.065631,
+      "impressions": 123110,
+      "clicks": 7558,
       "conversions": 5732.666666
     },
     {
@@ -2796,9 +2796,9 @@
       "name": "ACA / Health Insurance",
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
-      "spend": 2520.689027,
-      "impressions": 3562,
-      "clicks": 404,
+      "spend": 2520.749027,
+      "impressions": 3568,
+      "clicks": 405,
       "conversions": 167.0
     },
     {
@@ -2826,9 +2826,9 @@
       "name": "Brand",
       "campaign_id": "19638300165",
       "campaign_name": "PolicyEngine: US",
-      "spend": 706.441262,
-      "impressions": 2429,
-      "clicks": 605,
+      "spend": 707.861262,
+      "impressions": 2441,
+      "clicks": 606,
       "conversions": 131.679772
     },
     {
@@ -2866,8 +2866,8 @@
       "name": "Homepage (non-US)",
       "campaign_id": "19645727936",
       "campaign_name": "PolicyEngine: UK and rest of world",
-      "spend": 1684.978931,
-      "impressions": 2229,
+      "spend": 1680.538931,
+      "impressions": 2213,
       "clicks": 345,
       "conversions": 46.66667
     },
@@ -2966,9 +2966,9 @@
       "name": "GiveCalc year-end",
       "campaign_id": "24669658725",
       "campaign_name": "PolicyEngine: GiveCalc year-end",
-      "spend": 0.0,
-      "impressions": 3,
-      "clicks": 0,
+      "spend": 5.89,
+      "impressions": 50,
+      "clicks": 1,
       "conversions": 0.0
     }
   ],
@@ -3003,7 +3003,7 @@
         "What Is Child Tax Credit And How Much Is It Worth? Find Out Now"
       ],
       "spend": 1067.871465,
-      "impressions": 1575,
+      "impressions": 1557,
       "clicks": 83,
       "conversions": 0.0
     },
@@ -3077,9 +3077,9 @@
         "Calculate The Impact That Earned Income Tax Credit Would Have On Your Household Income",
         "The Federal Earned Income Tax Credit Is Accrued By Working And It Lowers Tax Liability"
       ],
-      "spend": 2339.88989,
-      "impressions": 5193,
-      "clicks": 204,
+      "spend": 2326.40989,
+      "impressions": 5148,
+      "clicks": 202,
       "conversions": 0.0
     },
     {
@@ -3647,9 +3647,9 @@
         "Should you file jointly or separately? See the full impact on taxes and benefits.",
         "Calculate your marriage penalty or bonus across taxes and benefits. Free on PolicyEngine."
       ],
-      "spend": 47606.995631,
-      "impressions": 122584,
-      "clicks": 7542,
+      "spend": 47678.065631,
+      "impressions": 123110,
+      "clicks": 7558,
       "conversions": 5732.666666
     },
     {
@@ -3823,9 +3823,9 @@
         "How would ACA changes affect your premiums? Enter your details and find out instantly.",
         "Model enhanced premium tax credits, subsidy cliffs, and ACA reforms. Free and open source."
       ],
-      "spend": 2520.689027,
-      "impressions": 3562,
-      "clicks": 404,
+      "spend": 2520.749027,
+      "impressions": 3568,
+      "clicks": 405,
       "conversions": 167.0
     },
     {
@@ -3966,9 +3966,9 @@
         "The only open-source microsimulation covering taxes and benefits across all 50 states.",
         "Calculate taxes and benefits under current law, and any policy reform."
       ],
-      "spend": 706.441262,
-      "impressions": 2429,
-      "clicks": 605,
+      "spend": 707.861262,
+      "impressions": 2441,
+      "clicks": 606,
       "conversions": 131.679772
     },
     {
@@ -4052,8 +4052,8 @@
         "Compute The Impact Of Policy Reforms. A Tool To Assist With Policy And Economic Research",
         "From Idea To Impact: Score Your Policy Reform On PolicyEngine's Policy Calculator"
       ],
-      "spend": 1684.978931,
-      "impressions": 2229,
+      "spend": 1680.538931,
+      "impressions": 2213,
       "clicks": 345,
       "conversions": 46.66667
     },
@@ -4387,7 +4387,7 @@
         "GiveCalc estimates how cash donations change your taxes. It's free and needs no account."
       ],
       "spend": 0.0,
-      "impressions": 1,
+      "impressions": 25,
       "clicks": 0,
       "conversions": 0.0
     },
@@ -4424,9 +4424,9 @@
         "Check whether making two years' donations at once would save you more tax.",
         "GiveCalc estimates how cash donations change your taxes. It's free and needs no account."
       ],
-      "spend": 0.0,
-      "impressions": 2,
-      "clicks": 0,
+      "spend": 5.89,
+      "impressions": 25,
+      "clicks": 1,
       "conversions": 0.0
     }
   ],
@@ -4435,10 +4435,10 @@
       "text": "marriage tax calculator",
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
-      "spend": 15091.796943,
-      "impressions": 38079,
-      "clicks": 2512,
-      "ctr": 0.06596811891068569
+      "spend": 15125.676943,
+      "impressions": 38276,
+      "clicks": 2522,
+      "ctr": 0.06588985264917964
     },
     {
       "text": "filing jointly vs separately",
@@ -4462,10 +4462,10 @@
       "text": "married vs single tax calculator",
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
-      "spend": 3950.257929,
-      "impressions": 5156,
-      "clicks": 727,
-      "ctr": 0.14100077579519008
+      "spend": 3952.697929,
+      "impressions": 5163,
+      "clicks": 728,
+      "ctr": 0.1410032926593066
     },
     {
       "text": "couples tax calculator",
@@ -4489,10 +4489,10 @@
       "text": "tax calculator",
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: US",
-      "spend": 2234.84989,
-      "impressions": 5023,
-      "clicks": 194,
-      "ctr": 0.03862233724865618
+      "spend": 2221.36989,
+      "impressions": 4978,
+      "clicks": 192,
+      "ctr": 0.038569706709521895
     },
     {
       "text": "scottish tax calculator",
@@ -4517,9 +4517,9 @@
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: US",
       "spend": 900.439478,
-      "impressions": 1123,
+      "impressions": 1116,
       "clicks": 70,
-      "ctr": 0.06233303650934995
+      "ctr": 0.06272401433691756
     },
     {
       "text": "scottish income tax rates",
@@ -4562,9 +4562,9 @@
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
       "spend": 626.50118,
-      "impressions": 841,
+      "impressions": 843,
       "clicks": 108,
-      "ctr": 0.12841854934601665
+      "ctr": 0.12811387900355872
     },
     {
       "text": "salary sacrifice calculator",
@@ -4603,40 +4603,40 @@
       "ctr": 0.10743801652892562
     },
     {
+      "text": "marriage tax impact",
+      "match_type": "PHRASE",
+      "campaign_name": "PolicyEngine: US",
+      "spend": 566.878068,
+      "impressions": 1513,
+      "clicks": 83,
+      "ctr": 0.05485789821546596
+    },
+    {
       "text": "marriage penalty",
       "match_type": "PHRASE",
       "campaign_name": "PolicyEngine: US",
       "spend": 560.386821,
-      "impressions": 1356,
+      "impressions": 1365,
       "clicks": 87,
-      "ctr": 0.06415929203539823
-    },
-    {
-      "text": "marriage tax impact",
-      "match_type": "PHRASE",
-      "campaign_name": "PolicyEngine: US",
-      "spend": 556.528068,
-      "impressions": 1460,
-      "clicks": 81,
-      "ctr": 0.05547945205479452
+      "ctr": 0.06373626373626373
     },
     {
       "text": "PolicyEngine",
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: UK and rest of world",
-      "spend": 552.223234,
-      "impressions": 1140,
-      "clicks": 244,
-      "ctr": 0.21403508771929824
+      "spend": 552.243234,
+      "impressions": 1144,
+      "clicks": 245,
+      "ctr": 0.21416083916083917
     },
     {
       "text": "economic policy",
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: UK and rest of world",
       "spend": 513.779218,
-      "impressions": 309,
+      "impressions": 302,
       "clicks": 33,
-      "ctr": 0.10679611650485436
+      "ctr": 0.10927152317880795
     },
     {
       "text": "state tax calculator",
@@ -4652,9 +4652,9 @@
       "match_type": "EXACT",
       "campaign_name": "PolicyEngine: US",
       "spend": 482.86412,
-      "impressions": 1619,
+      "impressions": 1621,
       "clicks": 381,
-      "ctr": 0.23533045089561458
+      "ctr": 0.2350400987045034
     },
     {
       "text": "uk tax calculator",
@@ -4678,10 +4678,10 @@
       "text": "public policy analysis",
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: UK and rest of world",
-      "spend": 399.852958,
-      "impressions": 585,
-      "clicks": 45,
-      "ctr": 0.07692307692307693
+      "spend": 395.392958,
+      "impressions": 573,
+      "clicks": 44,
+      "ctr": 0.07678883071553229
     },
     {
       "text": "uk income tax calculator",
@@ -4723,10 +4723,10 @@
       "text": "policyengine",
       "match_type": "EXACT",
       "campaign_name": "PolicyEngine: US",
-      "spend": 216.073541,
-      "impressions": 773,
-      "clicks": 220,
-      "ctr": 0.2846054333764554
+      "spend": 217.493541,
+      "impressions": 783,
+      "clicks": 221,
+      "ctr": 0.2822477650063857
     },
     {
       "text": "uk tax calculator",
@@ -4765,13 +4765,22 @@
       "ctr": 0.15254237288135594
     },
     {
+      "text": "should I get married taxes",
+      "match_type": "PHRASE",
+      "campaign_name": "PolicyEngine: US",
+      "spend": 177.21,
+      "impressions": 865,
+      "clicks": 27,
+      "ctr": 0.03121387283236994
+    },
+    {
       "text": "tax us",
       "match_type": "BROAD",
       "campaign_name": "PolicyEngine: US",
       "spend": 167.431987,
-      "impressions": 452,
+      "impressions": 441,
       "clicks": 13,
-      "ctr": 0.028761061946902654
+      "ctr": 0.02947845804988662
     },
     {
       "text": "salary sacrifice pension calculator",
@@ -4790,15 +4799,6 @@
       "impressions": 92,
       "clicks": 11,
       "ctr": 0.11956521739130435
-    },
-    {
-      "text": "should I get married taxes",
-      "match_type": "PHRASE",
-      "campaign_name": "PolicyEngine: US",
-      "spend": 152.81,
-      "impressions": 607,
-      "clicks": 24,
-      "ctr": 0.039538714991762765
     },
     {
       "text": "marriage penalty calculator",
@@ -4903,7 +4903,7 @@
       "location_name": "Argentina",
       "country_code": "AR",
       "spend": 99.315377,
-      "impressions": 481,
+      "impressions": 477,
       "clicks": 15,
       "conversions": 0.0
     },
@@ -4935,7 +4935,7 @@
       "location_name": "Bangladesh",
       "country_code": "BD",
       "spend": 27.750334,
-      "impressions": 52,
+      "impressions": 50,
       "clicks": 10,
       "conversions": 0.0
     },
@@ -5039,7 +5039,7 @@
       "location_name": "China",
       "country_code": "CN",
       "spend": 133.809218,
-      "impressions": 59,
+      "impressions": 55,
       "clicks": 11,
       "conversions": 0.0
     },
@@ -5175,7 +5175,7 @@
       "location_name": "Germany",
       "country_code": "DE",
       "spend": 23.01,
-      "impressions": 58,
+      "impressions": 57,
       "clicks": 16,
       "conversions": 3.0
     },
@@ -5526,9 +5526,9 @@
     {
       "location_name": "Pakistan",
       "country_code": "PK",
-      "spend": 41.65,
-      "impressions": 129,
-      "clicks": 16,
+      "spend": 37.19,
+      "impressions": 126,
+      "clicks": 15,
       "conversions": 0.0
     },
     {
@@ -5759,7 +5759,7 @@
       "location_name": "Turkey",
       "country_code": "TR",
       "spend": 314.91,
-      "impressions": 507,
+      "impressions": 501,
       "clicks": 38,
       "conversions": 0.0
     },
@@ -5774,16 +5774,16 @@
     {
       "location_name": "Egypt",
       "country_code": "EG",
-      "spend": 1.37,
-      "impressions": 17,
-      "clicks": 2,
+      "spend": 1.39,
+      "impressions": 19,
+      "clicks": 3,
       "conversions": 0.0
     },
     {
       "location_name": "United Kingdom",
       "country_code": "UK",
       "spend": 6220.809939,
-      "impressions": 21824,
+      "impressions": 21826,
       "clicks": 1472,
       "conversions": 55.5
     },
@@ -5798,9 +5798,9 @@
     {
       "location_name": "United States",
       "country_code": "US",
-      "spend": 64829.33652,
-      "impressions": 156825,
-      "clicks": 10289,
+      "spend": 64894.29652,
+      "impressions": 157353,
+      "clicks": 10306,
       "conversions": 6346.5
     },
     {
